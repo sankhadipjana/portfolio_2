@@ -89,7 +89,9 @@ export default function Portfolio() {
         <section className="md:col-start-1 md:row-start-2">
           <div className="mt-6 flex gap-3">
             <a
-              href="#projects"
+              href="https://github.com/sankhadipjana"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex-1 rounded-full bg-gradient-to-r from-violet-700 to-indigo-500 px-6 py-3 text-center text-sm font-semibold md:flex-none"
             >
               Explore My Work →
