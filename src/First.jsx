@@ -22,10 +22,7 @@ export default function Portfolio() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div
-      id="home"
-      className="min-h-screen bg-[#0f0f1f] bg-[url('/bg.png')] bg-cover bg-center text-white"
-    >
+    <div id="home" className=" text-white">
       <header className="sticky top-0 z-10  flex max-w-6xl items-center justify-between px-6 py-5 md:px-12">
         <a
           href="#home"

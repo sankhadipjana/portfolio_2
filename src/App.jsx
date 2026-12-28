@@ -1,10 +1,13 @@
 import First from "./First";
-import Second from "./Second";
+import Skills from "./Skills";
 
 function App() {
   return (
     <>
-      <First />
+      <div className=" bg-fixed bg-[url('/bg.png')]">
+        <First />
+        <Skills />
+      </div>
     </>
   );
 }
