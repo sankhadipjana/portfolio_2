@@ -18,12 +18,30 @@ const skills = [
   { name: "TypeScript", url: "https://www.typescriptlang.org" },
 ];
 
+// Welcome animation
+const welcomeStyles = `
+  @keyframes welcome {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .welcome {
+    animation: welcome 0.8s ease-out backwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .welcome { animation: none; }
+  }
+`;
+
 export default function Portfolio() {
   const [open, setOpen] = useState(false);
 
   return (
     <div id="home" className=" text-white">
-      <header className="sticky top-0 z-10  flex max-w-6xl items-center justify-between px-6 py-5 md:px-12">
+      <style>{welcomeStyles}</style>
+
+      <header className="welcome sticky top-0 z-10  flex max-w-6xl items-center justify-between px-6 py-5 md:px-12">
         <a
           href="#home"
           className="text-4xl  font-semibold italic tracking-tighter"
@@ -58,7 +76,10 @@ export default function Portfolio() {
       </header>
 
       <main className="mx-auto items-center pb-24 grid max-w-full min-h-fit md:grid-cols-2 md:px-12">
-        <section className="md:col-start-1 md:row-start-1 md:self-end">
+        <section
+          className="welcome md:col-start-1 md:row-start-1 md:self-end"
+          style={{ animationDelay: "0.2s" }}
+        >
           <span className="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm">
             <span className="h-2 w-2 rounded-full bg-green-400" />
             Full Stack Developer
@@ -76,7 +97,10 @@ export default function Portfolio() {
           </p>
         </section>
 
-        <div className="relative mt-6 self-end md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0">
+        <div
+          className="welcome relative mt-6 self-end md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0"
+          style={{ animationDelay: "0.4s" }}
+        >
           <img
             src="/my.png"
             alt="Portrait of me"
@@ -86,7 +110,10 @@ export default function Portfolio() {
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[40%] backdrop-blur-sm [mask-image:linear-gradient(to_bottom,transparent,black_60%)]" />
         </div>
 
-        <section className="md:col-start-1 md:row-start-2">
+        <section
+          className="welcome md:col-start-1 md:row-start-2"
+          style={{ animationDelay: "0.6s" }}
+        >
           <div className="mt-6 flex gap-3">
             <a
               href="https://github.com/sankhadipjana"
