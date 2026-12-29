@@ -101,15 +101,27 @@ export default function Portfolio() {
           className="welcome relative mt-6 self-end md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0"
           style={{ animationDelay: "0.4s" }}
         >
+          {/* code card: BEHIND the image */}
+          <div className="absolute left-2 top-2 z-10 rounded-xl border border-indigo-500/60 bg-[#0d1030]/90 px-4 py-3 font-mono text-xs leading-relaxed text-white shadow-[0_0_20px_rgba(99,102,241,0.45)] md:left-6 md:top-10 md:px-6 md:py-5 md:text-base">
+            <p>
+              <span className="text-purple-400">function</span>{" "}
+              <span className="text-emerald-300">status</span>(){"{"}
+            </p>
+            <p className="pl-[2ch]">
+              <span className="text-yellow-300">return</span>() {"}"};
+            </p>
+          </div>
+
+          {/* image: IN FRONT of the card */}
           <img
             src="/my.png"
             alt="Portrait of me"
-            className="mx-auto block w-full max-w-md [mask-image:linear-gradient(to_bottom,black_70%,transparent)] md:max-w-2xl"
+            className="relative z-10 mx-auto block w-full max-w-md [mask-image:linear-gradient(to_bottom,black_70%,transparent)] md:max-w-2xl"
           />
-          {/* blur layer over the bottom 30% */}
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[40%] backdrop-blur-sm [mask-image:linear-gradient(to_bottom,transparent,black_60%)]" />
-        </div>
 
+          {/* blur layer over the bottom 30% */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-[30%] backdrop-blur-sm [mask-image:linear-gradient(to_bottom,transparent,black_60%)]" />
+        </div>
         <section
           className="welcome md:col-start-1 md:row-start-2"
           style={{ animationDelay: "0.6s" }}
