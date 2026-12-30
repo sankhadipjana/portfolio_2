@@ -128,21 +128,21 @@ export default function Portfolio() {
         >
           <div className="mt-6 flex gap-3">
             <a
-              href="https://github.com/sankhadipjana"
+              href="https://www.linkedin.com/feed/update/urn:li:activity:7544073014926073857/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 rounded-full bg-gradient-to-r from-violet-700 to-indigo-500 px-6 py-3 text-center text-sm font-semibold md:flex-none"
             >
-              Explore My Work →
+              My degree →
             </a>
             {/* Replace with your intro video link */}
             <a
-              href="https://www.youtube.com/"
+              href="https://github.com/sankhadipjana"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 rounded-full border border-white/30 px-6 py-3 text-center text-sm font-semibold md:flex-none"
             >
-              ▶ Watch Intro
+              my Giithub →
             </a>
           </div>
 

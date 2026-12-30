@@ -66,7 +66,6 @@ export default function Project() {
       <style>{css}</style>
 
       <header className="pj-head">
-        <span className="pj-badge">My Projects</span>
         <h2>
           Projects <em>Journey</em>
         </h2>
