@@ -114,7 +114,7 @@ export default function Portfolio() {
 
           {/* image: IN FRONT of the card */}
           <img
-            src="/my.png"
+            src="my.png"
             alt="Portrait of me"
             className="relative z-10 mx-auto block w-full max-w-md [mask-image:linear-gradient(to_bottom,black_70%,transparent)] md:max-w-2xl"
           />
