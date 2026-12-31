@@ -2,47 +2,46 @@ const education = [
   {
     title: "BCA",
     place: "Mackout University",
-    date: "2023 – 2026",
+    date: "2021 – 2024",
     where: "India",
     color: "#c855ff",
     text: "Completed Bachelor of Computer Applications with a focus on modern technologies.",
   },
   {
-    title: "Higher Secondary (12th)",
-    place: "West Bengal Board",
-    date: "2021 – 2023",
+    title: "PL/SQL",
+    place: "Ardent",
+    date: "2023 – 2024",
     where: "India",
     color: "#38bdf8",
-    text: "Completed higher secondary education in Science stream.",
+    text: "Completed PL/SQL certification.",
   },
   {
-    title: "Secondary (10th)",
-    place: "West Bengal Board",
-    date: "2019 – 2021",
+    title: "Frontend Development",
+    place: "Simplilearn",
+    date: "2025",
     where: "India",
     color: "#2dfbd8",
     dot: "#b57bff",
-    text: "Completed secondary education with distinction.",
+    text: "Completed Frontend Development certification.",
+  },
+  {
+    title: "Python-fullstack",
+    place: "Kodnest",
+    date: "2026",
+    where: "India",
+    color: "#2dfbd8",
+    dot: "#b57bff",
+    text: "Completed Python-fullstack certification.",
   },
 ];
 
 const experience = [
   {
-    title: "Full Stack Developer",
-    place: "Personal Projects",
-    date: "2024 – Present",
+    title: "Fraud risk management againt",
+    place: "Netscribes",
+    date: "2024 – 2025 ",
     color: "#22e4ff",
     text: "Developed modern web applications using MERN stack, React, and Python.",
-  },
-  {
-    title: "Internship",
-    place: "Clinchstack Solutions",
-    date: "1 Month",
-    where: "Remote / Bangalore",
-    noPin: true,
-    color: "#1fffe0",
-    dot: "#22e4ff",
-    text: "Worked on real-world development projects and gained industry experience.",
   },
 ];
 
@@ -240,7 +239,7 @@ function Education() {
             className="ee-in text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight"
             style={delay(0.15)}
           >
-            Education &amp; <span className="ee-grad">Experience</span>
+            Education&amp; <span className="ee-grad">Experience</span>
           </h1>
           <p
             className="ee-in mt-3 text-sm sm:text-base lg:text-lg text-indigo-200"
@@ -250,9 +249,9 @@ function Education() {
           </p>
         </header>
 
-        <div className="mt-10 lg:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
+        <div className="mt-10 lg:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 ">
           <Card
-            title="Education"
+            title="Education & Certifications "
             subtitle="Learning never stops"
             icon={CAP}
             accent="#9333ea"

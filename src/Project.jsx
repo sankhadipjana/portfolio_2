@@ -17,28 +17,28 @@ const projects = [
     date: "jan 2026 – feb2026",
     text: "A modern portfolio website.",
     image: "/project2.png",
-    repo: `${GITHUB}/portfolio`,
+    repo: `https://github.com/sankhadipjana/portfolio_2`,
   },
   {
     title: "Spotify Clone",
     date: "oct  2025 – dec 2025",
     text: "Generate code using Gemini API.",
     image: "/project3.png",
-    repo: `${GITHUB}/ai-code-generator`,
+    repo: `https://github.com/sankhadipjana/spotify_clone`,
   },
   {
     title: "AI Code Generator",
     date: "jun 2025 – aug 2025",
     text: "Search and apply for jobs easily.",
     image: "/project4.png",
-    repo: `${GITHUB}/jobnest`,
+    repo: `https://github.com/sankhadipjana/Ai-code-generator`,
   },
   {
     title: "house price prediction",
     date: "jun 2024 – aug 2024",
     text: "Predict house prices based on various factors.",
     image: "/project5.png",
-    repo: `${GITHUB}/project-five`,
+    repo: `https://github.com/sankhadipjana/you-tube_clone`,
   },
 ];
 

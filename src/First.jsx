@@ -41,7 +41,7 @@ export default function Portfolio() {
     <div id="home" className=" text-white">
       <style>{welcomeStyles}</style>
 
-      <header className="welcome sticky top-0 z-10  flex max-w-6xl items-center justify-between px-6 py-5 md:px-12">
+      <header className="welcome top-0 z-10  flex max-w-6xl items-center justify-between px-6 py-5 md:px-12">
         <a
           href="#home"
           className="text-4xl  font-semibold italic tracking-tighter"
